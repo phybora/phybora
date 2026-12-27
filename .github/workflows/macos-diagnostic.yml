@@ -1,0 +1,19 @@
+name: macOS Runner Diagnostic
+
+on:
+  push:
+    branches:
+      - diagnostic/macos-arm64
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostic:
+    runs-on: macos-15
+    steps:
+      - run: uname -m
+      - run: sw_vers
+      - run: python3 --version
