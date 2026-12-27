@@ -1,8 +1,8 @@
 # Adding future editions and named variants
 
 The scientific edition and the Python package release are different concepts.
-PHYBORA-v1.0 is the frozen five-family generator; 1.0.0rc7 is the software
-release candidate providing access to it. The registry is deliberately
+PHYBORA-v1.0 is the frozen five-family generator; 1.0.0 is the stable software release target
+providing access to that same edition. The registry is deliberately
 open-ended: it is not a v1/v2 switch, and has no limit on the number of
 registered suites. Every suite retains its own generator, configuration,
 validation and provenance.

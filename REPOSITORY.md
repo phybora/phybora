@@ -5,12 +5,13 @@ scientific versions must not be mixed.
 
 | Ref | Meaning |
 |---|---|
-| main | v1.0.0rc7: frozen RC3 engine plus Python API, REST adapter, GPL-3.0-only licence, governance, edition/variant and optimizer registries, experiment runner, tests and CI |
+| main | v1.0.0: frozen RC3 engine plus Python API, REST adapter, GPL-3.0-only licence, governance, edition/variant and optimizer registries, experiment runner, tests and CI |
 | v1.0.0rc3 | Exact extracted v1.0.0rc3 release candidate |
 | v1.0.0rc4 | Earlier local GPLv3 packaging candidate |
 | v1.0.0rc5 | Governance and licensing release candidate |
 | v1.0.0rc6 | Extensible benchmarking platform release candidate |
-| v1.0.0rc7 | Open-ended edition and variant registry with lineage |
+| v1.0.0rc7 | Public PyPI release candidate; open-ended edition and variant registry with lineage |
+| v1.0.0 | Stable release target, gated on installed-wheel tests across Windows, Linux and macOS |
 | research/v2 | Separate frozen ARES research checkout (not public) |
 | v2.0.0-dev2-frozen-ares | Exact extracted frozen research package |
 

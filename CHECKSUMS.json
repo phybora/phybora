@@ -1,6 +1,6 @@
 {
-  "release": "PHYBORA 1.0.0rc7",
-  "algorithm_and_manifest_semantics": "Frozen archived manifests, seeds, coefficients, controls, objective evaluations, historical optimizer behaviors, study plans and qualification hashes are unchanged. RC6 adds a separate version-aware researcher runner with strict user-selected FE budgets and opt-in third-party algorithms. RC7 adds an append-only edition and named-variant catalog with optional canonical lineage; no new scientific suite is bundled.",
+  "release": "PHYBORA 1.0.0",
+  "algorithm_and_manifest_semantics": "Frozen archived manifests, seeds, coefficients, controls, objective evaluations, historical optimizer behaviors, study plans and qualification hashes are unchanged. RC6 adds a separate version-aware researcher runner with strict user-selected FE budgets and opt-in third-party algorithms. RC7 adds an append-only edition and named-variant catalog with optional canonical lineage; no new scientific suite is bundled. Stable software promotion changes version and release tooling only; no numerical engine, objective, original data or historical fingerprint is modified.",
   "scope": "GPL-3.0-only v1 engine and additive benchmarking platform; raw optimization/information CSVs not included; archival deposit pending. Private v2 excluded. No third-party optimizer code vendored. Original RC3 manifest at provenance/RC3_CHECKSUMS.json.",
   "files": [
     {
@@ -10,18 +10,18 @@
     },
     {
       "file": ".github/README.md",
-      "sha256": "f885b3ff543f0be955fa4a40757ec750be9de575d27286ecce2dfb87209c56b7",
-      "bytes": 2571
+      "sha256": "c9cd60983e0fa0bd45e3b71b6b9df874dd49d45836146e90e512bef747bab63c",
+      "bytes": 2727
     },
     {
       "file": ".github/workflows/publish.yml",
-      "sha256": "cfe66d3b82c9fef722109812ab7abcf0666b11a2892df7a71bf81ef433cdcc34",
-      "bytes": 1716
+      "sha256": "a751d922fe6c3e142b19c30cca262f062e30561e78cb1cc56d30b289a438cc9e",
+      "bytes": 4734
     },
     {
       "file": ".github/workflows/pypi-installation.yml",
-      "sha256": "fb83b9f2d19085c873a6350b20ee67cd23471ba2daeba0c2731204a99d0ecca8",
-      "bytes": 1815
+      "sha256": "4e25b7fe4a45421a73d14cd5edaae3abe8011f272300556ab8fc3ad7675a7c6b",
+      "bytes": 2316
     },
     {
       "file": ".github/workflows/validation.yml",
@@ -35,13 +35,13 @@
     },
     {
       "file": "CITATION.cff",
-      "sha256": "4ac662bc77118af8572c961f19fe4de80f1c599110311307a3324a193a67c3aa",
-      "bytes": 634
+      "sha256": "ea1b8203a2e06cfacb183f9ff6b34dfed264f03508f012cd9411e90c0f75de2a",
+      "bytes": 631
     },
     {
       "file": "CITATION.md",
-      "sha256": "9d76b20eba597199cc428e1a43a262b90d4e15f5c8de2053c4e1caae7cd382d2",
-      "bytes": 1097
+      "sha256": "548b400bac32ba1de95a137fa3558760bcc392bf1fd5179c276cd6599c26d6cd",
+      "bytes": 1093
     },
     {
       "file": "CONTRIBUTING.md",
@@ -70,13 +70,13 @@
     },
     {
       "file": "README.md",
-      "sha256": "273de0c2fe7ef7896ac59feceb1332d1184d8b159172c1cfca548785e1ba6082",
-      "bytes": 7960
+      "sha256": "a9a18ec136d779815f628bcb5a3084890f8d77f084126a3b642fefcdb63c1ab5",
+      "bytes": 8243
     },
     {
       "file": "REPOSITORY.md",
-      "sha256": "8f3ee9bb0596f477e9b5386e46fa1a0d132364c5c10b1e882ca64826746ea8d0",
-      "bytes": 3446
+      "sha256": "bde326014024760352df2cd7d07de585f240989ac9c1b3d3751cdfd4965b1a66",
+      "bytes": 3573
     },
     {
       "file": "SECURITY_AND_PROVENANCE.md",
@@ -175,8 +175,8 @@
     },
     {
       "file": "docs/EXTENSIONS.md",
-      "sha256": "2fade4cab1eae922b303210afc1f15d5adf4aeeef69ba0ddfd50cea3f6956517",
-      "bytes": 6045
+      "sha256": "63e5b6b1abaeae7486329d2195ae2caf825d5069a9fde4e39c8c0caf52709fc0",
+      "bytes": 6061
     },
     {
       "file": "docs/FIGURES.md",
@@ -195,8 +195,8 @@
     },
     {
       "file": "docs/INSTALLATION_TESTS.md",
-      "sha256": "e4db945084066c29de42338f14e57ac5d789b8d1882e7bc8a599569a0445aa01",
-      "bytes": 3424
+      "sha256": "d19f7170bdd56dc62b8ac0950bbcac6beec191944e419c21719dc19bb7573ab1",
+      "bytes": 4734
     },
     {
       "file": "docs/LICENSING.md",
@@ -205,8 +205,8 @@
     },
     {
       "file": "docs/OPTIMIZERS.md",
-      "sha256": "5b6c31a7f2ae8579d804d00fe9c8f0dad5d903f0157321396aa07c5df9980d68",
-      "bytes": 8786
+      "sha256": "467b1808ca866a4f2060a723abacb2f23272a5cb4b0285b8ea88f8b544afc8f0",
+      "bytes": 8783
     },
     {
       "file": "docs/PORTABLE_ARCHIVE_REPLAY.md",
@@ -220,18 +220,23 @@
     },
     {
       "file": "docs/PYTHON_API.md",
-      "sha256": "3ebda16c5e166ae7edfe69df2b487bff0a60d561704b59c64da8f972ce5d847e",
-      "bytes": 3551
+      "sha256": "ff232fa3f7bad6485218d697faa0c1b0fcaa2d7ed67903fb41be20f2a8456ac0",
+      "bytes": 3689
+    },
+    {
+      "file": "docs/RELEASE_NOTES_1.0.0.md",
+      "sha256": "fc4c9f85d8f9daf2a3b9a0b9ceb2ee4f19003506c95f9fa2f5a8ce289cb7ebcf",
+      "bytes": 2271
     },
     {
       "file": "docs/RELEASE_STATUS.md",
-      "sha256": "6a31e99335d1f62eaecb118e5aa911ebd52261c70d9ce8f575c6c9d2cbd8249e",
-      "bytes": 2150
+      "sha256": "cc29df0ea9e578c5709fd464286de94018a65888829ed5e21c4bda7fce6d7743",
+      "bytes": 2629
     },
     {
       "file": "docs/RELEASE_VERIFICATION.md",
-      "sha256": "3312a528a5fd036b352ead083ab8a3c92ab479262bebc0eb785f264fdcb952d8",
-      "bytes": 2391
+      "sha256": "b0e62ba5b59e8f8cde2bd4fd174d932a1d814144c86f050ea9c95ad324c9eb1c",
+      "bytes": 2739
     },
     {
       "file": "docs/REPRODUCIBILITY.md",
@@ -240,8 +245,8 @@
     },
     {
       "file": "docs/REST_API.md",
-      "sha256": "e14a6db874d79839730bcd387a6d847149df47b10bd5d2bb910c1843b135ee26",
-      "bytes": 2319
+      "sha256": "107dbed606def763a80fbcabf9f4340ed69de895ce5372f89a74078ca3dacfd8",
+      "bytes": 2316
     },
     {
       "file": "examples/example_configuration.json",
@@ -395,8 +400,8 @@
     },
     {
       "file": "phybora/_version.py",
-      "sha256": "6268f3f955a7db30d6ea59d257e169448ee6fb9cdef5d20893402d27e620e670",
-      "bytes": 100
+      "sha256": "27039fcda66484ccecacdc49d8111567294266ac3b6c9028319dc19d2fa74516",
+      "bytes": 97
     },
     {
       "file": "phybora/api.py",
@@ -530,8 +535,8 @@
     },
     {
       "file": "pyproject.toml",
-      "sha256": "6f69e81b225fa2b684e8d3978f6b600cf062a08ae9408f93fc4a4c701bc1f415",
-      "bytes": 1372
+      "sha256": "b3854e7cb067251390f65df7275fea8d163486c9ba9c2d8d350f709199f6c5f1",
+      "bytes": 1369
     },
     {
       "file": "requirements-rest.txt",
@@ -560,8 +565,8 @@
     },
     {
       "file": "tests/smoke_installed_package.py",
-      "sha256": "ddb3e9ebe6a057ef44b3b878c8bd88eeb2133581676fd0ea76e45945ceb37826",
-      "bytes": 9552
+      "sha256": "f65aac44e0bd66a3a6cc5230210fc17b4a2161b4948983c25108d37e2f59e516",
+      "bytes": 9549
     },
     {
       "file": "tests/smoke_stage_d_synthetic.py",

@@ -8,18 +8,22 @@ PHYBORA generates continuous optimization objectives from five stylized physical
 
 ## Installation
 
-Python 3.10 or later. The first public release candidate is
-[1.0.0rc7 on PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/).
+Python 3.10 or later. The stable software release target is 1.0.0,
+providing the same frozen PHYBORA-v1.0 scientific edition as the first
+[published release candidate](https://pypi.org/project/phybora-benchmark/1.0.0rc7/).
+The stable installation commands below apply once the gated
+[publication workflow](https://github.com/phybora/phybora/actions/workflows/publish.yml)
+succeeds. Until then, install 1.0.0rc7 explicitly.
 
 ```bash
-python -m pip install phybora-benchmark==1.0.0rc7
+python -m pip install phybora-benchmark==1.0.0
 python -m phybora list
 ```
 
 For CMA-ES, install the optional optimizer extra:
 
 ```bash
-python -m pip install "phybora-benchmark[optimizers]==1.0.0rc7"
+python -m pip install "phybora-benchmark[optimizers]==1.0.0"
 ```
 
 For development from a cloned source checkout, use

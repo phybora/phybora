@@ -56,7 +56,7 @@ async def rest_checks():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", default="1.0.0rc7")
+    parser.add_argument("--version", default="1.0.0")
     parser.add_argument("--with-cma", action="store_true")
     parser.add_argument("--with-rest", action="store_true")
     parser.add_argument("--report", type=Path, default=Path("phybora-smoke-report.json"))

@@ -5,7 +5,7 @@ different benchmark implementation. It is a local/deployable service, not
 a live hosted API or a requirement for Python users.
 
 ```sh
-python -m pip install "phybora-benchmark[rest]==1.0.0rc7"
+python -m pip install "phybora-benchmark[rest]==1.0.0"
 python -m uvicorn phybora.rest:app --host 127.0.0.1 --port 8000
 ```
 

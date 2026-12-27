@@ -20,7 +20,7 @@ For scientific attribution please cite the preprint linked by the
 }
 ```
 
-Record the software version (this release candidate is 1.0.0rc7), suite,
+Record the software version (this software version is 1.0.0), suite,
 generator configuration, random seeds, target, evaluation budget, and
 instance fingerprint alongside reported results. The DOI above identifies
 the preprint, not a software archive or accepted journal article. A software

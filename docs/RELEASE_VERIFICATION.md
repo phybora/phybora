@@ -31,11 +31,16 @@ None of these reproductions reruns the historical 131-million-evaluation
 optimizer study. Tests requiring CMA-ES must run with the optional `cma`
 package installed.
 
-## Release blockers
+## Release checks and remaining research archives
 
 The v1 software licence has been selected (GPL-3.0-only). The historical
 RC3 checksum manifest remains in the immutable tag and a provenance copy;
-the current release manifest checks the RC7 distribution files. Full
+the current release manifest checks the 1.0.0 distribution files. Full
 reaggregation still requires data availability metadata. The original merged optimization and information result
 CSVs are separate from this source archive. A public deposit or verified links
 are necessary for full independent reaggregation. See DATA_AVAILABILITY.md.
+
+The stable publication workflow builds the wheel once and runs the installed-wheel
+smoke test on Windows, Linux and macOS with Python 3.10 and 3.12 before
+PyPI publication. The GitHub release is created only after successful PyPI
+publication. This verifies software portability, not archived raw-data availability.

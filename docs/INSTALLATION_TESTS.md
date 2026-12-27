@@ -1,15 +1,14 @@
 # Published package installation verification
 
-The scientific edition is PHYBORA-v1.0. The software release currently
-under verification is `phybora-benchmark==1.0.0rc7`. The numerical engine,
+The scientific edition is PHYBORA-v1.0. The first published release candidate is `phybora-benchmark==1.0.0rc7`; the stable release target is `1.0.0`. The numerical engine,
 historical manifests, experimental files and frozen release tag are unchanged.
 
 ## Clean installation
 
-Run from a directory **outside** a source checkout:
+Run from a directory **outside** a source checkout. Use the stable version after publication, or retain `1.0.0rc7` until the publishing workflow succeeds:
 
 ```shell
-python -m pip install "phybora-benchmark[optimizers,rest]==1.0.0rc7" "httpx>=0.27,<1"
+python -m pip install "phybora-benchmark[optimizers,rest]==1.0.0" "httpx>=0.27,<1"
 python -m phybora --version
 python -m phybora list
 python -m phybora algorithms
@@ -57,16 +56,35 @@ SciPy 1.17.0: 40 instances, six base optimizers, four CLI campaign runs,
 one external adapter run and seven REST checks, all passed. The local artifact test did not test
 the optional CMA-ES dependency or independently redownload the wheel from PyPI.
 A user also demonstrated a public PyPI install and both catalogues on
-Windows/Python 3.15. The new hosted matrix is designed to confirm all
-three operating systems from the PyPI index; do not report it as passing
-until its jobs actually complete.
+Windows/Python 3.15. The hosted RC7 matrix ([run 52128174964](https://github.com/phybora/phybora/actions/runs/52128174964))
+passed all four Windows/Linux jobs, including CMA-ES. Both macOS jobs
+were cancelled before test execution, including the rerun. macOS is
+unverified, not a demonstrated compatibility failure.
 
 The same script may be run manually from outside the source checkout:
 
 ```shell
-python /path/to/phybora/tests/smoke_installed_package.py --with-cma --with-rest
+python /path/to/phybora/tests/smoke_installed_package.py --version 1.0.0 --with-cma --with-rest
 ```
 
 Omit either flag if the corresponding extras are not installed. Use
 `--report` to choose the JSON report path. This is functional smoke testing,
 not a research performance comparison or a rerun of the historical campaign.
+
+## Stable release gate
+
+The tag-triggered publication workflow builds exactly one set of release
+distributions. The already-built wheel is installed in separate hosted jobs
+on Windows, Linux and the explicit macOS 15 ARM runner (Python 3.10 and 3.12).
+Each job validates the actual installed release with CMA-ES and REST extras.
+The PyPI publish job requires all six jobs to succeed. GitHub Release
+creation follows successful publication. No scientific source or frozen
+archive is changed to achieve portability.
+
+The published-package workflow runs again after a successful publish
+workflow, installing the released version from PyPI. It can also be
+dispatched manually with a specific version. Push and pull-request checks
+default to the already-published RC7 to avoid testing an unavailable release.
+If a hosted runner is cancelled, do not count that as a passing test, and
+rerun only unfinished jobs. When the PyPI step has succeeded, do not rerun a
+successful publish job or recreate its tag; PyPI versions are immutable.

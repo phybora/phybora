@@ -9,12 +9,12 @@ geometry with exact historical instance identities.
 
 [Official website](https://phybora.github.io/) · [Scientific citation](../CITATION.md)
 
-The v1 software uses GPL-3.0-only. The first public release candidate, 1.0.0rc7, is available on [PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/). Stable release approval, full raw experiment data and archival citation metadata remain separate tasks.
+The v1 software uses GPL-3.0-only. The first public release candidate, 1.0.0rc7, is available on [PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/). Version 1.0.0 is the stable release target; its installation command applies once the gated [publishing workflow](https://github.com/phybora/phybora/actions/workflows/publish.yml) succeeds. Full raw experiment data and archival citation metadata remain separate tasks.
 
 ## Python
 
 ```bash
-python -m pip install phybora-benchmark==1.0.0rc7
+python -m pip install phybora-benchmark==1.0.0
 ```
 
 ```python
@@ -40,10 +40,10 @@ problem.save("instance.json")
 ## Versions
 
 - **v1.0**: manuscript-compatible frozen numerical engine; the `main`
-  candidate adds an optional convenience API without altering the engine.
+  software includes an optional convenience API without altering the engine.
 - **v2.0**: separate research development on composition, coupling and
   geometry. The frozen ARES study is an independent private research
-  branch and is not included in the v1 public release candidate.
+  branch and is not included in the v1 public software.
 
 Do not treat local mathematical qualification or pilot performance as
 completed confirmatory experiments.

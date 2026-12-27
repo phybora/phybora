@@ -1,6 +1,15 @@
 name: Published package installation
 on:
   workflow_dispatch:
+    inputs:
+      release:
+        description: Exact published PHYBORA version to install
+        required: true
+        default: '1.0.0rc7'
+        type: string
+  workflow_run:
+    workflows: ["Publish PHYBORA to PyPI"]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -14,18 +23,19 @@ permissions:
   contents: read
 jobs:
   installed-smoke:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'v'))
     name: PyPI / ${{ matrix.os }} / Python ${{ matrix.python }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, macos-15, windows-latest]
         python: ['3.10', '3.12']
     env:
       OPENBLAS_NUM_THREADS: 1
       OMP_NUM_THREADS: 1
-      PHYBORA_RELEASE: "1.0.0rc7"
+      PHYBORA_RELEASE: ${{ inputs.release || github.event.workflow_run.head_branch || '1.0.0rc7' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,14 +47,15 @@ jobs:
         working-directory: ${{ runner.temp }}
         shell: bash
         run: |
+          release="${PHYBORA_RELEASE#v}"
           python -m pip install --upgrade pip
-          python -m pip install --no-cache-dir --index-url https://pypi.org/simple "phybora-benchmark[optimizers,rest]==$PHYBORA_RELEASE" "httpx>=0.27,<1"
+          python -m pip install --no-cache-dir --index-url https://pypi.org/simple "phybora-benchmark[optimizers,rest]==$release" "httpx>=0.27,<1"
           python -m pip check
       - name: Run installed package smoke test
         working-directory: ${{ runner.temp }}
         shell: bash
         run: |
-          python "$GITHUB_WORKSPACE/tests/smoke_installed_package.py" --version "$PHYBORA_RELEASE" --with-cma --with-rest --report phybora-smoke-report.json
+          python "$GITHUB_WORKSPACE/tests/smoke_installed_package.py" --version "${PHYBORA_RELEASE#v}" --with-cma --with-rest --report phybora-smoke-report.json
       - uses: actions/upload-artifact@v4
         with:
           name: installed-smoke-${{ matrix.os }}-py${{ matrix.python }}
