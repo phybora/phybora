@@ -15,13 +15,13 @@
     },
     {
       "file": ".github/workflows/publish.yml",
-      "sha256": "2936780f211c941666e50f97611aede2ba2a53997c08c912aa250c5a57317c95",
-      "bytes": 1712
+      "sha256": "cfe66d3b82c9fef722109812ab7abcf0666b11a2892df7a71bf81ef433cdcc34",
+      "bytes": 1716
     },
     {
       "file": ".github/workflows/validation.yml",
-      "sha256": "a8e06b22534427f2bad75910d129932c06af63121e151b68a88240baf2eb0083",
-      "bytes": 982
+      "sha256": "fed537b6c98622457eec3707c097b17eb38b2bab959f96ed76a5167b2a746bc1",
+      "bytes": 986
     },
     {
       "file": ".gitignore",
@@ -199,6 +199,11 @@
       "bytes": 8760
     },
     {
+      "file": "docs/PORTABLE_ARCHIVE_REPLAY.md",
+      "sha256": "ef75c2b3f68774521e859f27c185780c0fe6fec7602e6c0f38078d36532a06bd",
+      "bytes": 2278
+    },
+    {
       "file": "docs/PROJECT_IDENTITY.md",
       "sha256": "b91a5a4711aa6535381bbe913ee977adc2ad9750a12b39fa4eab862317a583d9",
       "bytes": 2269
@@ -210,18 +215,18 @@
     },
     {
       "file": "docs/RELEASE_STATUS.md",
-      "sha256": "bbdd86fa685d56d615e9e69b9ca10887090423b40cfa1393f9fcee097e4b48ca",
-      "bytes": 1498
+      "sha256": "d089dfe7ffe7295afc09921df39531ab4d07505b86466e89faa4256d972c1089",
+      "bytes": 1638
     },
     {
       "file": "docs/RELEASE_VERIFICATION.md",
-      "sha256": "f6f576d82834532cdff8b90e9de8f3b8e85d4d03e85eb80d775ed0c6a74896d9",
-      "bytes": 2070
+      "sha256": "3312a528a5fd036b352ead083ab8a3c92ab479262bebc0eb785f264fdcb952d8",
+      "bytes": 2391
     },
     {
       "file": "docs/REPRODUCIBILITY.md",
-      "sha256": "06c2c0614b927ae5a1b41e2fe5e25dbff57608dfe9bb3689a2c102f3eb934202",
-      "bytes": 4162
+      "sha256": "02f448ee20b7c9263f653d3e3e35b1f15f483cbce43b1f33e657165a8a815df3",
+      "bytes": 4378
     },
     {
       "file": "docs/REST_API.md",
@@ -504,6 +509,11 @@
       "bytes": 7753
     },
     {
+      "file": "provenance/ARCHIVED_MINIMIZERS.json",
+      "sha256": "b4549b46516f780446feb730d804407d42a0766f0d35ae54494db6000de35ae9",
+      "bytes": 628294
+    },
+    {
       "file": "provenance/RC3_CHECKSUMS.json",
       "sha256": "427f3e5d3e10c1b69d384f83b31c01b72898616cce9d9c5644fd8447938da73f",
       "bytes": 14611
@@ -534,6 +544,11 @@
       "bytes": 1385
     },
     {
+      "file": "tests/check_portable_archive.py",
+      "sha256": "f79c916751ced0fd59dd68c39c9c7c5ccf7e8c78304eda8ff09936712c3de94e",
+      "bytes": 4937
+    },
+    {
       "file": "tests/smoke_stage_d_synthetic.py",
       "sha256": "13cd42da3027c1dcb2d475e7ad0d60aecde92851610da88882e0c7da2e050e5e",
       "bytes": 4403
@@ -557,6 +572,11 @@
       "file": "tests/test_platform.py",
       "sha256": "583cd9d7c79027eef84f2d536d99d7b2ba9e4976cf11cc03b4f2fee65c428ad1",
       "bytes": 12205
+    },
+    {
+      "file": "tests/test_portable_archive.py",
+      "sha256": "bacc06f49666883dd94b8527c524814b8e1ea45b567f3545649957439717faba",
+      "bytes": 1552
     },
     {
       "file": "tests/test_release_invariants.py",

@@ -61,3 +61,5 @@ python tests/smoke_stage_d_synthetic.py
 ```
 
 This creates temporary **synthetic** CSVs with the full output schema and record counts to verify the analysis pipeline. It is not a rerun of the actual experiment, and its simulated values must not be interpreted as scientific findings.
+
+The portable archive verifier checks the original manifest fingerprints and numerical minimizers without requiring byte-identical math-library rounding. See [strict and portable replay](PORTABLE_ARCHIVE_REPLAY.md).

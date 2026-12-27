@@ -18,7 +18,7 @@ and final software archival metadata to be completed. The preprint citation
 is recorded in CITATION.cff and CITATION.md; no software DOI is claimed.
 
 The original and updated tests, package installation and 3,100-instance
-fingerprint replay are verified. The full optimizer campaign was not rerun;
+portable fingerprint replay are verified; the unmodified strict replay depends on the floating-point environment. See [portable archive replay](PORTABLE_ARCHIVE_REPLAY.md). The full optimizer campaign was not rerun;
 exact optimizer output equivalence across Python/numerical library
 versions is not guaranteed. The unpublished v2 research branch remains
 outside this release.

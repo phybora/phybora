@@ -10,7 +10,8 @@ checksums are preserved in the archive-compatibility layer and old plan files;
 
 ```bash
 python -m pytest -q
-python tests/check_full_archive.py
+python tests/check_portable_archive.py  # required cross-platform archive verification
+python tests/check_full_archive.py      # strict byte-exact replay; environment-dependent
 python tests/verify_release_checksums.py
 python tests/smoke_stage_d_synthetic.py
 ```
@@ -19,7 +20,7 @@ The direct archive checker also works from a clean source checkout without insta
 The extended invariants check matched source/representation composition,
 active transformation and transport Jacobian determinants, reconstruction of
 30 archived source scales, parameter rejection and analytic stationary-point
-counts. The complete fingerprint test verifies all 3,100 archived manifests.
+counts. The portable fingerprint test verifies all 3,100 archived manifests, with a hash-certified historical minimizer and independent numerical checks. The raw exact replay count is reported separately; see [portable replay](PORTABLE_ARCHIVE_REPLAY.md).
 The RC6 and RC7 platform tests cover the version registry, external module and
 entry-point adapters, arbitrarily large chosen budgets, atomic batches,
 seven optimizer choices, deterministic replay and campaign output. RC7
