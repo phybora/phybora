@@ -1,0 +1,422 @@
+{
+  "release": "PHYBORA 1.0.0rc3",
+  "algorithm_and_manifest_semantics": "Public PHYBORA manifests have new public hashes; frozen archived manifests, seeds, coefficients, controls, objective evaluations, optimizer behaviors, plans, and qualification hashes are unchanged.",
+  "scope": "Research software and included aggregate evidence; raw optimization/information CSVs not included; software license and release deposit pending.",
+  "files": [
+    {
+      "file": ".gitignore",
+      "sha256": "9fa47a3bd12fb9a13adb66e6053264cbbb2e3441f3eaffb0f1b977bf993c89d3",
+      "bytes": 126
+    },
+    {
+      "file": "CITATION.md",
+      "sha256": "e351f37fef5f71b2b4f20f81e6f4bb6254995ce96fe87fe2d49df789e2dc69c7",
+      "bytes": 416
+    },
+    {
+      "file": "LICENSE_REQUIRED.md",
+      "sha256": "11eae9147041018b16b3d9c0ca3cfadf9a6cf3ea861638e56525a9eb5e9f90d3",
+      "bytes": 545
+    },
+    {
+      "file": "README.md",
+      "sha256": "138866e5889cf7df909c9b5b89c5cb9f55697ed52da0f297580c8e2382423994",
+      "bytes": 5081
+    },
+    {
+      "file": "SECURITY_AND_PROVENANCE.md",
+      "sha256": "176c276d868b374b6b797b66324ccf7626a586434e937939adce9929518bfef2",
+      "bytes": 565
+    },
+    {
+      "file": "analysis/full_stage_d.py",
+      "sha256": "abad8d40d42300887ad04735fdb71c1fe2cacb8dfe2a2fc474b71b4dbfd23e74",
+      "bytes": 38300
+    },
+    {
+      "file": "analysis/regime_diagnostics.py",
+      "sha256": "7cdfd440500fa5e65a0bdf75096286424a86a7e069be4b860fd2818e42e77382",
+      "bytes": 22072
+    },
+    {
+      "file": "data/aggregated/anytime_observed_conditional_with_coverage.csv",
+      "sha256": "280d7536e8dfa3d68f41248d68326a96d5d2472d58cadfae8fb026521487f038",
+      "bytes": 84294
+    },
+    {
+      "file": "data/aggregated/design_primary_source_clustered_effects.csv",
+      "sha256": "a2f30a31171c18e8c864fec0ede44e369c8e6ff38a5935f2421a370e836a4e98",
+      "bytes": 725
+    },
+    {
+      "file": "data/aggregated/difficulty_by_family_dimension_algorithm.csv",
+      "sha256": "91f4c3d15f58247beff6f94ffbf10e278bd755d84696331811946dc24ac7f524",
+      "bytes": 10383
+    },
+    {
+      "file": "data/aggregated/difficulty_family_overview.csv",
+      "sha256": "03f72af1b04b484d04d2930f67097668da9c534ba1bb6cfe806b5799627aa4e8",
+      "bytes": 955
+    },
+    {
+      "file": "data/aggregated/heldout_primary_source_clustered_effects.csv",
+      "sha256": "72925095f3ecf6b90aff28110c66814059e54b9817f11fb00a8b1defedcd9e18",
+      "bytes": 713
+    },
+    {
+      "file": "data/aggregated/identity_source_difficulty.csv",
+      "sha256": "981114313ed4559e6afb2f565811052b469013b1d864a2c0f426b0472ced60d8",
+      "bytes": 161503
+    },
+    {
+      "file": "data/aggregated/multitarget_attainment_exploratory.csv",
+      "sha256": "bbd8ed59ec47cffe87679b2b496919898bd5c354b472d2673bd338e3a6489bd1",
+      "bytes": 22356
+    },
+    {
+      "file": "data/aggregated/optimizer_discrimination_by_family.csv",
+      "sha256": "566d33855ddc1598eaa97fb5be916ec9060ca7103bd5a4aa7c4b23c1d2773598",
+      "bytes": 1939
+    },
+    {
+      "file": "data/aggregated/predictive_generalization_results.json",
+      "sha256": "aced06754f3344c91e04a6d79b6ebeb12a25d8d0749addf041efb44b251b4771",
+      "bytes": 2595
+    },
+    {
+      "file": "data/aggregated/qualification_results.csv",
+      "sha256": "11e2adbb5aedd85e8fd1283abe522059eb1302ee09b89f8c4d3a2f84c1d0ac15",
+      "bytes": 1424328
+    },
+    {
+      "file": "data/aggregated/qualification_source_scales.csv",
+      "sha256": "a7d3da65bf558372804cc296b1236451eee48395086ae1e537d13477be889809",
+      "bytes": 13231
+    },
+    {
+      "file": "data/aggregated/qualification_summary.json",
+      "sha256": "334a5b37b811d412a81fb15eaf8237448fbb475e5c7b08df563b3cf93207e627",
+      "bytes": 363
+    },
+    {
+      "file": "data/aggregated/representation_sensitivity_per_source_algorithm.csv",
+      "sha256": "cc9dbb6a0143be69ac5b6bcccfdfabee98a9822ae1a58017241bae03845c1912",
+      "bytes": 192471
+    },
+    {
+      "file": "data/aggregated/strength_change_stratified.csv",
+      "sha256": "5c2f219be7a64b2d2afdbb095a2628771ae56193b4157f4d2713b52987b28c04",
+      "bytes": 23912
+    },
+    {
+      "file": "docs/DATA_AVAILABILITY.md",
+      "sha256": "66fe9bbf95bf242f973f634b58130767bdd54ca8284b7fd317f17de8968af694",
+      "bytes": 1768
+    },
+    {
+      "file": "docs/FIGURES.md",
+      "sha256": "9e720835a823be6111d0e381e8215a2ae160e4bd836fab4c354aa7b058036f0d",
+      "bytes": 1366
+    },
+    {
+      "file": "docs/IDENTITY_AND_COMPATIBILITY.md",
+      "sha256": "a6eb1e7de50c2ab14291bea7a0da92b75c8b148e343113581922e812fdcd9270",
+      "bytes": 1297
+    },
+    {
+      "file": "docs/IMPLEMENTATION_MAP.md",
+      "sha256": "67f14e6b274901a4032ac7796915a0616b18d44fcd5639da0340ec1d60c7b324",
+      "bytes": 3874
+    },
+    {
+      "file": "docs/RELEASE_STATUS.md",
+      "sha256": "d66502c354caae54fb043cd023c24bc0ceb7a4d2a3192ec74fa3feec6ccec5ed",
+      "bytes": 890
+    },
+    {
+      "file": "docs/RELEASE_VERIFICATION.md",
+      "sha256": "d2c41906cddcb2e5c31afce0fbbe3702e4fa26aa9771e3cca3e35a05c0430a3d",
+      "bytes": 1493
+    },
+    {
+      "file": "docs/REPRODUCIBILITY.md",
+      "sha256": "06c2c0614b927ae5a1b41e2fe5e25dbff57608dfe9bb3689a2c102f3eb934202",
+      "bytes": 4162
+    },
+    {
+      "file": "examples/example_configuration.json",
+      "sha256": "d5861761813b060658f486f332187a472ec207834b735e9c1a2a8bcf6fc27728",
+      "bytes": 308
+    },
+    {
+      "file": "examples/quickstart.py",
+      "sha256": "3dfb594d6daf8ff10a131cd49cde1c11d2514508e6f64bf07530a85f3a8c43cc",
+      "bytes": 867
+    },
+    {
+      "file": "figures/algorithm_family_dimension_heldout.pdf",
+      "sha256": "25cedb73b97ad79e9694704faea9954df1f76fd1aa92530d76c85e659f761a58",
+      "bytes": 23308
+    },
+    {
+      "file": "figures/algorithm_family_dimension_heldout.png",
+      "sha256": "40a7ef38fbe00005c9e0cd53e09f3e6e096c784cc43e4996be60232938720785",
+      "bytes": 60520
+    },
+    {
+      "file": "figures/all_five_families_controls.pdf",
+      "sha256": "1516292469ff02e0b0a13d70dbbf478babe10dfac901b4da056d86c8a76cde25",
+      "bytes": 3065745
+    },
+    {
+      "file": "figures/all_five_families_controls.png",
+      "sha256": "88ed0180d8fd92564e283fd04f69114e97d012bc0a39bd05d8c95a9a666aa3c1",
+      "bytes": 839612
+    },
+    {
+      "file": "figures/all_five_families_matched.pdf",
+      "sha256": "71e1764993a8fe46b65e356673a2512d521de3a69c3b3773d03e2bf2a1066d8d",
+      "bytes": 2078231
+    },
+    {
+      "file": "figures/all_five_families_matched.png",
+      "sha256": "2e5acee28790b7fbe89a133ff2993ea07b98947ad03a9c72339f4c306b454eb0",
+      "bytes": 791751
+    },
+    {
+      "file": "figures/anytime_two_difficult_regimes.pdf",
+      "sha256": "73e29a7c5408c79ee76cc5b3640b8a42f06c2cfd2bf624dccd4245c4627fb00e",
+      "bytes": 23717
+    },
+    {
+      "file": "figures/anytime_two_difficult_regimes.png",
+      "sha256": "7634c9459163bfad4bfab5c1bbecf2fd206ee0ddabac665425ed9043c87ccc48",
+      "bytes": 100421
+    },
+    {
+      "file": "figures/family_dimension_heatmap.pdf",
+      "sha256": "e08a9c8f679779283de3f2d9541bbf277187888b10693c98e69b3f52d9d315a1",
+      "bytes": 16400
+    },
+    {
+      "file": "figures/five_families_controls_wide.pdf",
+      "sha256": "d6716af4ec34aed009605eba7d671cd74db77311770418161debd94c5ff32a46",
+      "bytes": 1922333
+    },
+    {
+      "file": "figures/five_families_controls_wide.png",
+      "sha256": "19fb03479edfab3016b1e76f68bd69340019ee09ffe52be68bbdecdc62da66f0",
+      "bytes": 637977
+    },
+    {
+      "file": "figures/five_families_matched_wide.pdf",
+      "sha256": "c5d8efba04792f77664172c83355190ca72622c272861de7604e6ed1de5cb589",
+      "bytes": 2384298
+    },
+    {
+      "file": "figures/five_families_matched_wide.png",
+      "sha256": "95d78e4676573eb367fa4122f7b6140b99aa05ddf4c09044d0d525250d802957",
+      "bytes": 753267
+    },
+    {
+      "file": "figures/identity_success.pdf",
+      "sha256": "2dce85a9cf1d8a064ae451b072a2d4bfd2d97675aec6c6d067340020bac5ca50",
+      "bytes": 14533
+    },
+    {
+      "file": "figures/representation_effects.pdf",
+      "sha256": "d4b62ec22c69130491f5794c5c55baf7d1fa414ae67d40e8291671d150fc7ff8",
+      "bytes": 15877
+    },
+    {
+      "file": "figures/source_level_difficulty_distribution.pdf",
+      "sha256": "a7647610f35669a42fb80eddab8a6f5b606aa6ac55ad7b0c5e000071937d2f5c",
+      "bytes": 22125
+    },
+    {
+      "file": "figures/source_level_difficulty_distribution.png",
+      "sha256": "746333a30a98fc7e44b7d427584acf2ff7ffd01a5d6ad7a9bb97ad704059ef1e",
+      "bytes": 53902
+    },
+    {
+      "file": "figures/target_ladder.pdf",
+      "sha256": "99ef5714ef7a530ace66174706ec0e8080122a5a1b03ccace76423ce38c8a9d8",
+      "bytes": 17840
+    },
+    {
+      "file": "figures/three_dimensional/PHYBORA_Five_Energy_Families_with_3D.pdf",
+      "sha256": "336f43237d4623f105372a6762cc7bab5774f4268c38bbcb1ad981b310c4199b",
+      "bytes": 798167
+    },
+    {
+      "file": "figures/three_dimensional/PHYBORA_Five_Energy_Families_with_3D.png",
+      "sha256": "0c905f9cda5ca69d88a92e338b36f740ba2d68c4aff881143626e65b05c253eb",
+      "bytes": 1669419
+    },
+    {
+      "file": "figures/three_dimensional/PHYBORA_Native_Energy_Control_Recipes_with_3D.pdf",
+      "sha256": "6e8d3e56f217849b2c0c3fd4c63ef8542b62235099b755acd18b81d29fe42448",
+      "bytes": 685936
+    },
+    {
+      "file": "figures/three_dimensional/PHYBORA_Native_Energy_Control_Recipes_with_3D.png",
+      "sha256": "637c613434c05e71af96a814a90abf6e82ae36602c07b2e5e9a124226cb8bf89",
+      "bytes": 1570566
+    },
+    {
+      "file": "fullscale/planned_instance_matrix.csv",
+      "sha256": "67a44480fa1f389337d9021fb26f6fb82cc7ae3207acb8120e3ef4de0b1ac85b",
+      "bytes": 542287
+    },
+    {
+      "file": "phybora/__init__.py",
+      "sha256": "8300fa6ab421e91fb6e817237b5d990751f8d1257c441456ec96824fefa119a6",
+      "bytes": 1141
+    },
+    {
+      "file": "phybora/__main__.py",
+      "sha256": "dcc1c5844cda08b5c34f48af2d4be354cacb9e8d48270516ac6f42cfc8594a10",
+      "bytes": 1972
+    },
+    {
+      "file": "phybora/_archive_compatibility.py",
+      "sha256": "18fed4170269d9a1b3a4ff131c7b47cc9cacd34595e8eecbb33ba7a7cf16f3ac",
+      "bytes": 609
+    },
+    {
+      "file": "phybora/controls.py",
+      "sha256": "1103468f5345f9804d6162f37d4929e32d1d00af2cf525b2fc6cc3dcd310661c",
+      "bytes": 4240
+    },
+    {
+      "file": "phybora/flows.py",
+      "sha256": "9184c144cbd17810df0b81792a4bd909ff4c0ddc297fc1461aa816cb432b84ea",
+      "bytes": 4707
+    },
+    {
+      "file": "phybora/fullscale_info.py",
+      "sha256": "92e57da69f342601eb37a1e9d83a395379527f4be3f019bdec47ac7dc73e14ec",
+      "bytes": 3002
+    },
+    {
+      "file": "phybora/fullscale_solvers.py",
+      "sha256": "a8760659aaf93ee0de56edde5bb8be4efe3b45f56d7bb7a54cbd98369bfb8827",
+      "bytes": 3060
+    },
+    {
+      "file": "phybora/identity.py",
+      "sha256": "1f5fa25df082b484713fcd21444b769fa92e9074576b2c5e773b05511acb967b",
+      "bytes": 214
+    },
+    {
+      "file": "phybora/placed.py",
+      "sha256": "6a25aa928beac1c015ab1a7651b9b2f1e3eb0538dc5071965abdf97d5b6ce9b8",
+      "bytes": 3738
+    },
+    {
+      "file": "phybora/sources.py",
+      "sha256": "5643917336b37bdad9e32115eba79fa0d47e0eecf1912e74ddfdf85bd849dbbe",
+      "bytes": 6903
+    },
+    {
+      "file": "phybora/transport.py",
+      "sha256": "9b0fa4bb70872712d57008b806068bb14cb84d06a941afff77dc327c615f2c5f",
+      "bytes": 7031
+    },
+    {
+      "file": "plans/native_v23_info_design_01/config.json",
+      "sha256": "45409f96da5549fa0179ca117ef94a5de1f7896af9686a1e1ba41efde775140a",
+      "bytes": 10961
+    },
+    {
+      "file": "plans/native_v23_opt_design_01/config.json",
+      "sha256": "b9c262a82312ab88546e44a83273fb0ca8223ed1600465b02e8ad462eb383f31",
+      "bytes": 616793
+    },
+    {
+      "file": "plans/native_v23_opt_heldout_01/config.json",
+      "sha256": "aecd6d325e8d8397c14cceb4a1c40931090e87e6a442ae92ef07d95b17db020a",
+      "bytes": 411387
+    },
+    {
+      "file": "plans/native_v23_qualify_all_01/config.json",
+      "sha256": "3311705a93651f9ecb027818de01d82513e602a78b033df179008b9d8f5a5ca1",
+      "bytes": 17882
+    },
+    {
+      "file": "plots/algorithm_figures.py",
+      "sha256": "70840e71f6a8fb38222aafdd0af50480db55054c5ad9d8302e5da3687b3da1bf",
+      "bytes": 2773
+    },
+    {
+      "file": "plots/energy_landscapes.py",
+      "sha256": "bd036c096c8671268d25e676b1818b9a870e01f7bb42a06b392a908d953a1eea",
+      "bytes": 9241
+    },
+    {
+      "file": "plots/source_distribution.py",
+      "sha256": "a698796394d015684c7e9eebe5267655b0945247562aba3a17f790e478f8348a",
+      "bytes": 2016
+    },
+    {
+      "file": "plots/summary_figures.py",
+      "sha256": "d1f55acfbad5945f364e7814d9da818fe601f59c0d74faf0d3b2822828f10d67",
+      "bytes": 3783
+    },
+    {
+      "file": "plots/three_dimensional.py",
+      "sha256": "833b2bc63e6c78a12dd11be6f5400d3c6c89aba7f4ea6e6b821c280d166497e9",
+      "bytes": 7753
+    },
+    {
+      "file": "pyproject.toml",
+      "sha256": "a01aebc7a0da11419c2795d5c183e32763ee7f495e1870a514f6cc670ea32127",
+      "bytes": 790
+    },
+    {
+      "file": "scripts/fullscale_analyze.py",
+      "sha256": "8c45228cdd91e22f0e9af4c4940555182b559218af84f82e21f1a7ae7c247cea",
+      "bytes": 7974
+    },
+    {
+      "file": "scripts/fullscale_jobs.py",
+      "sha256": "fb38792f0c7db902242cf3ec29bbc50dfd65adc230bd8ff24d8194569d86b8d9",
+      "bytes": 16790
+    },
+    {
+      "file": "tests/check_full_archive.py",
+      "sha256": "b08c60e0c3f79a9dbbbb55e9807ae6493f1a76c7401ed6996fc5a48cc45b6079",
+      "bytes": 1385
+    },
+    {
+      "file": "tests/smoke_stage_d_synthetic.py",
+      "sha256": "13cd42da3027c1dcb2d475e7ad0d60aecde92851610da88882e0c7da2e050e5e",
+      "bytes": 4403
+    },
+    {
+      "file": "tests/test_api.py",
+      "sha256": "03d9ac7acdcea33d812fd4c792ecf4efda6c73faa406d9100e9ffa3c4860a834",
+      "bytes": 1071
+    },
+    {
+      "file": "tests/test_brand_identity.py",
+      "sha256": "4bdbc9191b873dd18913c54e9f7e50a69581ab5a6a733b955a6324b7c0f7021d",
+      "bytes": 2047
+    },
+    {
+      "file": "tests/test_generator.py",
+      "sha256": "82ce434575311658f6326e7e59f6c662ba951ab98bd8c9d51e0fbbd3b6209351",
+      "bytes": 5052
+    },
+    {
+      "file": "tests/test_release_invariants.py",
+      "sha256": "f2f67c95aa286f5d7930c202fb295e3c3412b0cedbc80f2eff40bc340a2803ce",
+      "bytes": 5850
+    },
+    {
+      "file": "tests/verify_release_checksums.py",
+      "sha256": "a5351b7fdc6fa0e395e18b1192364cabe4fab775dc3f1d85845cba982cd8c5c9",
+      "bytes": 734
+    }
+  ]
+}

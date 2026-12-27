@@ -1,0 +1,565 @@
+{
+  "counted_optimizer_budget": "200*D for full; 80 for smoke",
+  "design_sha256": "67a44480fa1f389337d9021fb26f6fb82cc7ae3207acb8120e3ef4de0b1ac85b",
+  "info_budgets": [
+    32,
+    128,
+    512
+  ],
+  "optimizer_algorithms": [
+    "random",
+    "es",
+    "de",
+    "cma"
+  ],
+  "optimizer_repetitions": 8,
+  "plan_sha256": "a9f0afea4e440cdf55057c68bdb9ed2100df52035db9d60e410a5fd54f88208c",
+  "profile": "full",
+  "run_id": "native_v23_info_design_01",
+  "schema": 1,
+  "split": "design",
+  "stage": "information",
+  "suite": "ISOFLOW-native-v2.3",
+  "tasks": [
+    {
+      "base_id": "disordered_field_d10_s1000"
+    },
+    {
+      "base_id": "disordered_field_d10_s1001"
+    },
+    {
+      "base_id": "disordered_field_d10_s1002"
+    },
+    {
+      "base_id": "disordered_field_d10_s1003"
+    },
+    {
+      "base_id": "disordered_field_d10_s1004"
+    },
+    {
+      "base_id": "disordered_field_d10_s1005"
+    },
+    {
+      "base_id": "disordered_field_d10_s1006"
+    },
+    {
+      "base_id": "disordered_field_d10_s1007"
+    },
+    {
+      "base_id": "disordered_field_d10_s1008"
+    },
+    {
+      "base_id": "disordered_field_d10_s1009"
+    },
+    {
+      "base_id": "disordered_field_d10_s1010"
+    },
+    {
+      "base_id": "disordered_field_d10_s1011"
+    },
+    {
+      "base_id": "disordered_field_d2_s1000"
+    },
+    {
+      "base_id": "disordered_field_d2_s1001"
+    },
+    {
+      "base_id": "disordered_field_d2_s1002"
+    },
+    {
+      "base_id": "disordered_field_d2_s1003"
+    },
+    {
+      "base_id": "disordered_field_d2_s1004"
+    },
+    {
+      "base_id": "disordered_field_d2_s1005"
+    },
+    {
+      "base_id": "disordered_field_d2_s1006"
+    },
+    {
+      "base_id": "disordered_field_d2_s1007"
+    },
+    {
+      "base_id": "disordered_field_d2_s1008"
+    },
+    {
+      "base_id": "disordered_field_d2_s1009"
+    },
+    {
+      "base_id": "disordered_field_d2_s1010"
+    },
+    {
+      "base_id": "disordered_field_d2_s1011"
+    },
+    {
+      "base_id": "disordered_field_d5_s1000"
+    },
+    {
+      "base_id": "disordered_field_d5_s1001"
+    },
+    {
+      "base_id": "disordered_field_d5_s1002"
+    },
+    {
+      "base_id": "disordered_field_d5_s1003"
+    },
+    {
+      "base_id": "disordered_field_d5_s1004"
+    },
+    {
+      "base_id": "disordered_field_d5_s1005"
+    },
+    {
+      "base_id": "disordered_field_d5_s1006"
+    },
+    {
+      "base_id": "disordered_field_d5_s1007"
+    },
+    {
+      "base_id": "disordered_field_d5_s1008"
+    },
+    {
+      "base_id": "disordered_field_d5_s1009"
+    },
+    {
+      "base_id": "disordered_field_d5_s1010"
+    },
+    {
+      "base_id": "disordered_field_d5_s1011"
+    },
+    {
+      "base_id": "elastic_network_d10_s1000"
+    },
+    {
+      "base_id": "elastic_network_d10_s1001"
+    },
+    {
+      "base_id": "elastic_network_d10_s1002"
+    },
+    {
+      "base_id": "elastic_network_d10_s1003"
+    },
+    {
+      "base_id": "elastic_network_d10_s1004"
+    },
+    {
+      "base_id": "elastic_network_d10_s1005"
+    },
+    {
+      "base_id": "elastic_network_d10_s1006"
+    },
+    {
+      "base_id": "elastic_network_d10_s1007"
+    },
+    {
+      "base_id": "elastic_network_d10_s1008"
+    },
+    {
+      "base_id": "elastic_network_d10_s1009"
+    },
+    {
+      "base_id": "elastic_network_d10_s1010"
+    },
+    {
+      "base_id": "elastic_network_d10_s1011"
+    },
+    {
+      "base_id": "elastic_network_d2_s1000"
+    },
+    {
+      "base_id": "elastic_network_d2_s1001"
+    },
+    {
+      "base_id": "elastic_network_d2_s1002"
+    },
+    {
+      "base_id": "elastic_network_d2_s1003"
+    },
+    {
+      "base_id": "elastic_network_d2_s1004"
+    },
+    {
+      "base_id": "elastic_network_d2_s1005"
+    },
+    {
+      "base_id": "elastic_network_d2_s1006"
+    },
+    {
+      "base_id": "elastic_network_d2_s1007"
+    },
+    {
+      "base_id": "elastic_network_d2_s1008"
+    },
+    {
+      "base_id": "elastic_network_d2_s1009"
+    },
+    {
+      "base_id": "elastic_network_d2_s1010"
+    },
+    {
+      "base_id": "elastic_network_d2_s1011"
+    },
+    {
+      "base_id": "elastic_network_d5_s1000"
+    },
+    {
+      "base_id": "elastic_network_d5_s1001"
+    },
+    {
+      "base_id": "elastic_network_d5_s1002"
+    },
+    {
+      "base_id": "elastic_network_d5_s1003"
+    },
+    {
+      "base_id": "elastic_network_d5_s1004"
+    },
+    {
+      "base_id": "elastic_network_d5_s1005"
+    },
+    {
+      "base_id": "elastic_network_d5_s1006"
+    },
+    {
+      "base_id": "elastic_network_d5_s1007"
+    },
+    {
+      "base_id": "elastic_network_d5_s1008"
+    },
+    {
+      "base_id": "elastic_network_d5_s1009"
+    },
+    {
+      "base_id": "elastic_network_d5_s1010"
+    },
+    {
+      "base_id": "elastic_network_d5_s1011"
+    },
+    {
+      "base_id": "landau_transition_d10_s1000"
+    },
+    {
+      "base_id": "landau_transition_d10_s1001"
+    },
+    {
+      "base_id": "landau_transition_d10_s1002"
+    },
+    {
+      "base_id": "landau_transition_d10_s1003"
+    },
+    {
+      "base_id": "landau_transition_d10_s1004"
+    },
+    {
+      "base_id": "landau_transition_d10_s1005"
+    },
+    {
+      "base_id": "landau_transition_d10_s1006"
+    },
+    {
+      "base_id": "landau_transition_d10_s1007"
+    },
+    {
+      "base_id": "landau_transition_d10_s1008"
+    },
+    {
+      "base_id": "landau_transition_d10_s1009"
+    },
+    {
+      "base_id": "landau_transition_d10_s1010"
+    },
+    {
+      "base_id": "landau_transition_d10_s1011"
+    },
+    {
+      "base_id": "landau_transition_d2_s1000"
+    },
+    {
+      "base_id": "landau_transition_d2_s1001"
+    },
+    {
+      "base_id": "landau_transition_d2_s1002"
+    },
+    {
+      "base_id": "landau_transition_d2_s1003"
+    },
+    {
+      "base_id": "landau_transition_d2_s1004"
+    },
+    {
+      "base_id": "landau_transition_d2_s1005"
+    },
+    {
+      "base_id": "landau_transition_d2_s1006"
+    },
+    {
+      "base_id": "landau_transition_d2_s1007"
+    },
+    {
+      "base_id": "landau_transition_d2_s1008"
+    },
+    {
+      "base_id": "landau_transition_d2_s1009"
+    },
+    {
+      "base_id": "landau_transition_d2_s1010"
+    },
+    {
+      "base_id": "landau_transition_d2_s1011"
+    },
+    {
+      "base_id": "landau_transition_d5_s1000"
+    },
+    {
+      "base_id": "landau_transition_d5_s1001"
+    },
+    {
+      "base_id": "landau_transition_d5_s1002"
+    },
+    {
+      "base_id": "landau_transition_d5_s1003"
+    },
+    {
+      "base_id": "landau_transition_d5_s1004"
+    },
+    {
+      "base_id": "landau_transition_d5_s1005"
+    },
+    {
+      "base_id": "landau_transition_d5_s1006"
+    },
+    {
+      "base_id": "landau_transition_d5_s1007"
+    },
+    {
+      "base_id": "landau_transition_d5_s1008"
+    },
+    {
+      "base_id": "landau_transition_d5_s1009"
+    },
+    {
+      "base_id": "landau_transition_d5_s1010"
+    },
+    {
+      "base_id": "landau_transition_d5_s1011"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1000"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1001"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1002"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1003"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1004"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1005"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1006"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1007"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1008"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1009"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1010"
+    },
+    {
+      "base_id": "morse_multiwell_d10_s1011"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1000"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1001"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1002"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1003"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1004"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1005"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1006"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1007"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1008"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1009"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1010"
+    },
+    {
+      "base_id": "morse_multiwell_d2_s1011"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1000"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1001"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1002"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1003"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1004"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1005"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1006"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1007"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1008"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1009"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1010"
+    },
+    {
+      "base_id": "morse_multiwell_d5_s1011"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1000"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1001"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1002"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1003"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1004"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1005"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1006"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1007"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1008"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1009"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1010"
+    },
+    {
+      "base_id": "pinned_lattice_d10_s1011"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1000"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1001"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1002"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1003"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1004"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1005"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1006"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1007"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1008"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1009"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1010"
+    },
+    {
+      "base_id": "pinned_lattice_d2_s1011"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1000"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1001"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1002"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1003"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1004"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1005"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1006"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1007"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1008"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1009"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1010"
+    },
+    {
+      "base_id": "pinned_lattice_d5_s1011"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "merged_sha256": "11e2adbb5aedd85e8fd1283abe522059eb1302ee09b89f8c4d3a2f84c1d0ac15",
+  "optimizer_objective_evaluations": 0,
+  "plan_sha256": "02d08febf9a540ea64465d7925e7349ee86cb9762a0930b127ff2baf4a892d31",
+  "records": 3100,
+  "run_id": "native_v23_qualify_all_01",
+  "split": "all",
+  "stage": "qualify",
+  "tasks": 300,
+  "unique_native_sources": 300
+}

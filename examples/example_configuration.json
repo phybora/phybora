@@ -1,0 +1,12 @@
+{
+  "family": "disordered_field",
+  "dimension": 2,
+  "instance_seed": 1001,
+  "placement_seed": 1409,
+  "geometry_seed": 1,
+  "pattern": "local",
+  "strength": 1.4,
+  "source_mode": "spread",
+  "mode": "free",
+  "controls": {"stiffness_scale": 1.0, "disorder_strength_scale": 1.0, "defect_fraction": 1.0}
+}
