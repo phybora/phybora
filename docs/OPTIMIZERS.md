@@ -23,7 +23,7 @@ adapters, not claimed to reproduce any original algorithm publication exactly.
 Install the optional dependency for CMA-ES:
 
 ```sh
-python -m pip install ".[optimizers]"
+python -m pip install "phybora-benchmark[optimizers]==1.0.0rc7"
 ```
 
 The five NumPy reference algorithms and SciPy adapter are included with the

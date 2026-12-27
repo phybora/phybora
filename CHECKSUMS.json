@@ -10,13 +10,18 @@
     },
     {
       "file": ".github/README.md",
-      "sha256": "14fd541e9a97bd1b860206625c5d79333932773f1a0a5ccf01c992cd67a0e181",
-      "bytes": 2393
+      "sha256": "f885b3ff543f0be955fa4a40757ec750be9de575d27286ecce2dfb87209c56b7",
+      "bytes": 2571
     },
     {
       "file": ".github/workflows/publish.yml",
       "sha256": "cfe66d3b82c9fef722109812ab7abcf0666b11a2892df7a71bf81ef433cdcc34",
       "bytes": 1716
+    },
+    {
+      "file": ".github/workflows/pypi-installation.yml",
+      "sha256": "fb83b9f2d19085c873a6350b20ee67cd23471ba2daeba0c2731204a99d0ecca8",
+      "bytes": 1815
     },
     {
       "file": ".github/workflows/validation.yml",
@@ -65,13 +70,13 @@
     },
     {
       "file": "README.md",
-      "sha256": "0cb7e37508f9f6f3c771e0660bda85cc25bdd6dcd2404258f2f41198ee328172",
-      "bytes": 7289
+      "sha256": "273de0c2fe7ef7896ac59feceb1332d1184d8b159172c1cfca548785e1ba6082",
+      "bytes": 7960
     },
     {
       "file": "REPOSITORY.md",
-      "sha256": "d2c04099c5063bf87077e20cb4f225715f1a3520e34bbe1961e6334cdad770f7",
-      "bytes": 3260
+      "sha256": "8f3ee9bb0596f477e9b5386e46fa1a0d132364c5c10b1e882ca64826746ea8d0",
+      "bytes": 3446
     },
     {
       "file": "SECURITY_AND_PROVENANCE.md",
@@ -189,14 +194,19 @@
       "bytes": 3874
     },
     {
+      "file": "docs/INSTALLATION_TESTS.md",
+      "sha256": "e4db945084066c29de42338f14e57ac5d789b8d1882e7bc8a599569a0445aa01",
+      "bytes": 3424
+    },
+    {
       "file": "docs/LICENSING.md",
       "sha256": "f03cc4567b73c7c8c89930f9d346b7478385899f13a63b42609035f49522a222",
       "bytes": 3069
     },
     {
       "file": "docs/OPTIMIZERS.md",
-      "sha256": "2a2a04d5aedb062ff5c48bc0d364503840d2ec8b33efb6f3a7a59a27e557b979",
-      "bytes": 8760
+      "sha256": "5b6c31a7f2ae8579d804d00fe9c8f0dad5d903f0157321396aa07c5df9980d68",
+      "bytes": 8786
     },
     {
       "file": "docs/PORTABLE_ARCHIVE_REPLAY.md",
@@ -210,13 +220,13 @@
     },
     {
       "file": "docs/PYTHON_API.md",
-      "sha256": "c5153286ff1c63f28b8c084be3e4520f4edde325593888d2b0d67d29f842ba04",
-      "bytes": 3228
+      "sha256": "3ebda16c5e166ae7edfe69df2b487bff0a60d561704b59c64da8f972ce5d847e",
+      "bytes": 3551
     },
     {
       "file": "docs/RELEASE_STATUS.md",
-      "sha256": "d089dfe7ffe7295afc09921df39531ab4d07505b86466e89faa4256d972c1089",
-      "bytes": 1638
+      "sha256": "6a31e99335d1f62eaecb118e5aa911ebd52261c70d9ce8f575c6c9d2cbd8249e",
+      "bytes": 2150
     },
     {
       "file": "docs/RELEASE_VERIFICATION.md",
@@ -230,8 +240,8 @@
     },
     {
       "file": "docs/REST_API.md",
-      "sha256": "97a277593ceeeb987f0d3f81880aae99d3deba6283a98dbe2ccfd7ab87d847be",
-      "bytes": 2293
+      "sha256": "e14a6db874d79839730bcd387a6d847149df47b10bd5d2bb910c1843b135ee26",
+      "bytes": 2319
     },
     {
       "file": "examples/example_configuration.json",
@@ -547,6 +557,11 @@
       "file": "tests/check_portable_archive.py",
       "sha256": "f79c916751ced0fd59dd68c39c9c7c5ccf7e8c78304eda8ff09936712c3de94e",
       "bytes": 4937
+    },
+    {
+      "file": "tests/smoke_installed_package.py",
+      "sha256": "ddb3e9ebe6a057ef44b3b878c8bd88eeb2133581676fd0ea76e45945ceb37826",
+      "bytes": 9552
     },
     {
       "file": "tests/smoke_stage_d_synthetic.py",

@@ -9,12 +9,12 @@ geometry with exact historical instance identities.
 
 [Official website](https://phybora.github.io/) · [Scientific citation](../CITATION.md)
 
-The v1 software uses GPL-3.0-only. This is a release candidate; full raw experiment data, archival citation metadata and final release publication remain separate tasks.
+The v1 software uses GPL-3.0-only. The first public release candidate, 1.0.0rc7, is available on [PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/). Stable release approval, full raw experiment data and archival citation metadata remain separate tasks.
 
 ## Python
 
 ```bash
-python -m pip install .
+python -m pip install phybora-benchmark==1.0.0rc7
 ```
 
 ```python
@@ -27,6 +27,7 @@ print(problem.optimum, problem(problem.minimizer))
 problem.save("instance.json")
 ```
 
+[Website API guide](https://phybora.github.io/api.html) ·
 [Python API guide](../docs/PYTHON_API.md) ·
 [Optimizers and external plugins](../docs/OPTIMIZERS.md) ·
 [Future editions](../docs/EXTENSIONS.md) ·

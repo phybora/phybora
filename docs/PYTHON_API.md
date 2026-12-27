@@ -2,14 +2,23 @@
 
 The package is named `phybora-benchmark` and imported as `phybora`. This
 repository candidate retains the original 1.0.0rc3 engine and adds a
-convenience and version-aware experiment API (RC7), licensed under GPL-3.0-only. It has not yet been
-published to PyPI.
+convenience and version-aware experiment API (RC7), licensed under GPL-3.0-only.
+The first public release candidate, [1.0.0rc7](https://pypi.org/project/phybora-benchmark/1.0.0rc7/), is published on PyPI.
 
-## Install from the repository
+## Install the published package
 
 ```shell
-python -m pip install .
+python -m pip install phybora-benchmark==1.0.0rc7
+python -m phybora list
 ```
+
+To additionally enable CMA-ES:
+
+```shell
+python -m pip install "phybora-benchmark[optimizers]==1.0.0rc7"
+```
+
+From a cloned source checkout, `python -m pip install .` remains available.
 
 ## Generate and evaluate
 

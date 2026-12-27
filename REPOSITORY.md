@@ -20,8 +20,9 @@ it does not change the frozen numerical implementation, data, instance plans
 or fingerprint semantics. The optional API wraps the existing
 `make_placed_instance` function. RC6 introduced the additive benchmark platform. RC7 adds named variant
 metadata, lineage, extension namespaces and catalog filtering. No historical solver
-code has been changed. No public GitHub push or
-PyPI upload has been made.
+code has been changed. The public RC7 tag was pushed and published to PyPI
+on 2026-12-27. Earlier candidate tags and the private research freeze are
+local archival references, not necessarily public Git refs.
 
 The two immutable sources remain unchanged in the author's saved files:
 
@@ -45,12 +46,12 @@ freeze verification with the recorded dependencies, quickstart replay
 and the optimizer test harness. The lock includes 45 source hashes, 2,200
 data hashes and one lock digest. No full optimization campaign was rerun.
 
-## Before publication
+## Publication and archival requirements
 
 The maintainer selected GPL-3.0-only for v1, matching GNBG. The original
 licence placeholder remains in the immutable RC3 tag only. The official
-website is https://phybora.github.io/. The planned separate dedicated code
-repository URL is not declared until it is created and confirmed. The
+website is https://phybora.github.io/. The official public code repository is https://github.com/phybora/phybora;
+the package is https://pypi.org/project/phybora-benchmark/. The
 preprint citation is included; archival software citation and raw data
 availability must still be addressed before a complete archival release.
 Publish only the cleared v1 branch. Do not push the v2 research branch or its tag to a public repository without a

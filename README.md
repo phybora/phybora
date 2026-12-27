@@ -8,19 +8,29 @@ PHYBORA generates continuous optimization objectives from five stylized physical
 
 ## Installation
 
-Python 3.10 or later:
+Python 3.10 or later. The first public release candidate is
+[1.0.0rc7 on PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/).
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -e ".[full]"
+python -m pip install phybora-benchmark==1.0.0rc7
+python -m phybora list
 ```
 
-For generator-only use, `python -m pip install -e .` is enough. The `cma` dependency is needed to reproduce CMA-ES experiments; Pandas and Matplotlib are needed for the full analysis and figures.
+For CMA-ES, install the optional optimizer extra:
+
+```bash
+python -m pip install "phybora-benchmark[optimizers]==1.0.0rc7"
+```
+
+For development from a cloned source checkout, use
+`python -m pip install -e ".[full]"` in a virtual environment.
+The `analysis` extra supplies Pandas and Matplotlib; the separate `rest`
+extra supplies the local HTTP service. See the [installed-package
+verification guide](docs/INSTALLATION_TESTS.md).
 
 ## Researcher API
 
-See the [Python API guide](docs/PYTHON_API.md) and [optional REST API](docs/REST_API.md). The original generator remains available through the interface below.
+See the [website API guide](https://phybora.github.io/api.html), [Python API guide](docs/PYTHON_API.md) and [optional REST API](docs/REST_API.md). The original generator remains available through the interface below.
 
 ## Algorithm benchmarking, editions and variants
 
@@ -72,8 +82,8 @@ print(problem.manifest()["generator"], problem.manifest()["suite"])
 
 A generated **instance** is a specific source, placement and representation. The public
 `problem.manifest()` identifies the benchmark as `PHYBORA-v1.0` and provides a public SHA-256.
-For exact replay of the frozen qualification and optimization plans,
-`problem.archived_manifest()` preserves the original experiment-specific SHA-256.
+For replay of the frozen qualification and optimization plans,
+`problem.archived_manifest()` uses the original experiment-specific manifest format; exact raw hashes depend on the numerical environment.
 The two fingerprints are linked in the public manifest; they are not interchangeable. The five family identifiers are in `phybora.FAMILIES`. The historical programmatic key `morse_multiwell` denotes the paper's *sextic multiwell* family; it is not the exponential molecular Morse potential.
 
 ## Benchmark design
@@ -90,11 +100,13 @@ Valid nonnegative energies are composed with a source-minimizer transport and an
 
 ```bash
 python -m pytest -q
-python tests/check_full_archive.py
+python tests/check_portable_archive.py
 python tests/verify_release_checksums.py
+# Strict byte-exact replay (numerical-environment dependent):
+python tests/check_full_archive.py
 ```
 
-The test suite checks representative source construction, known minimizers, inverse mappings, objective composition, frozen plan hashes and archived instance fingerprints. The full archive check regenerates all 3,100 frozen instance fingerprints. Source/plan metadata and existing results are never overwritten by the tests.
+The test suite checks representative source construction, known minimizers, inverse mappings, objective composition, frozen plan hashes and archived instance fingerprints. The portable archive check verifies all 3,100 frozen instance fingerprints, allowing only independently verified minimizer roundoff. See [strict and portable replay](docs/PORTABLE_ARCHIVE_REPLAY.md). Source/plan metadata and existing results are never overwritten by the tests.
 
 ## Reproducing the manuscript
 

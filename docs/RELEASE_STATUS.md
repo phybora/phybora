@@ -11,8 +11,14 @@ and distinct future implementation namespaces. Neither candidate is a
 new scientific benchmark edition; no speculative variant is shipped.
 
 The software is ready for use subject to the distribution documentation.
-No public GitHub push, official version publication, hosted REST deployment,
-or PyPI publication is claimed. Full archival reproducibility still requires
+The public v1 repository is https://github.com/phybora/phybora.
+The tag [v1.0.0rc7](https://github.com/phybora/phybora/tree/v1.0.0rc7)
+was successfully [published to PyPI](https://pypi.org/project/phybora-benchmark/1.0.0rc7/)
+on 2026-12-27. [Publishing workflow](https://github.com/phybora/phybora/actions/runs/52083991011).
+The source validation passed 63 tests and all 3,100 raw historical
+fingerprints on its recorded CI runner. Installed-package checks and the
+cross-platform workflow are described in [installation tests](INSTALLATION_TESTS.md).
+The stable 1.0.0 release and production REST hosting are not claimed. Full archival reproducibility still requires
 the original raw experimental merged CSVs to be deposited or clearly linked,
 and final software archival metadata to be completed. The preprint citation
 is recorded in CITATION.cff and CITATION.md; no software DOI is claimed.
