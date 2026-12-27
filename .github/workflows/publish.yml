@@ -1,0 +1,61 @@
+name: Publish PHYBORA to PyPI
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phybora-pypi-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify release tag matches package metadata
+        run: |
+          python - <<'CHECK'
+          import os, tomllib
+          with open("pyproject.toml", "rb") as f:
+              version = tomllib.load(f)["project"]["version"]
+          assert os.environ["GITHUB_REF_NAME"] == "v" + version, "Tag must match package version"
+          CHECK
+      - run: python -m pip install "numpy==2.3.5" "scipy==1.17.0" "cma==4.6.0" "pytest>=8,<10" build twine .
+      - run: python -m pip install -r requirements-rest.txt
+      - run: python tests/verify_release_checksums.py
+      - run: python -m pytest -q
+      - run: python tests/check_full_archive.py
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phybora-distributions
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/phybora-benchmark/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: phybora-distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

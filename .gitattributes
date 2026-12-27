@@ -1,0 +1,2 @@
+# Preserve every release artifact byte-for-byte across platforms.
+* -text

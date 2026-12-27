@@ -20,6 +20,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://phybora.github.io/"
+Repository = "https://github.com/phybora/phybora"
+Issues = "https://github.com/phybora/phybora/issues"
 Paper = "https://arxiv.org/abs/2612.08162"
 
 [project.scripts]

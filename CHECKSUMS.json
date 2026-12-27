@@ -4,9 +4,19 @@
   "scope": "GPL-3.0-only v1 engine and additive benchmarking platform; raw optimization/information CSVs not included; archival deposit pending. Private v2 excluded. No third-party optimizer code vendored. Original RC3 manifest at provenance/RC3_CHECKSUMS.json.",
   "files": [
     {
+      "file": ".gitattributes",
+      "sha256": "9e9a27f82d339798b76f289ef1dd24fefb611013cd78fe33c7505af717da8359",
+      "bytes": 74
+    },
+    {
       "file": ".github/README.md",
       "sha256": "14fd541e9a97bd1b860206625c5d79333932773f1a0a5ccf01c992cd67a0e181",
       "bytes": 2393
+    },
+    {
+      "file": ".github/workflows/publish.yml",
+      "sha256": "2936780f211c941666e50f97611aede2ba2a53997c08c912aa250c5a57317c95",
+      "bytes": 1712
     },
     {
       "file": ".github/workflows/validation.yml",
@@ -500,8 +510,8 @@
     },
     {
       "file": "pyproject.toml",
-      "sha256": "cfe47ba2da906adbd0adff759fa76ed0518433eceab402b8348c431bf2bcb6f5",
-      "bytes": 1269
+      "sha256": "6f69e81b225fa2b684e8d3978f6b600cf062a08ae9408f93fc4a4c701bc1f415",
+      "bytes": 1372
     },
     {
       "file": "requirements-rest.txt",
